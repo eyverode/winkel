@@ -78,7 +78,7 @@
 
 ## デモ
 
-<a href="https://eyver.top/winkel/film"><img src="docs/film-en.jpg" alt="Winkel" width="100%"></a>
+https://github.com/user-attachments/assets/fc35b07c-ac46-49c9-b30a-1b235dd46282
 
 <sub>24秒、画面の文字は英語。最初は消音なので、音を出してご覧ください。9言語の字幕付きは[ウェブサイト](https://eyver.top/winkel/)で見られます。</sub>
 
@@ -154,7 +154,7 @@ node --test test/*.test.mjs
 - 名前は[Dietrich Nikolaus Winkel](https://en.wikipedia.org/wiki/Dietrich_Nikolaus_Winkel)にちなみます。1814年に、のちのメトロノームとなる振り子を作った人です。ドイツ語で「角度」を意味します。
 - [Per-Tab Audio Control](https://chromewebstore.google.com/detail/per-tab-audio-control/fhbglapkjnbiokdjlfbddcchakgpfijg)と[Global Speed](https://github.com/polywock/globalSpeed)から着想を得ました。コードは一から書いたもので、両者のコードは含みません。
 - フォント：[Zalando Sans](https://github.com/zalando/sans)、[OFL](extension/ui/zalando-OFL.txt)。
-- ウェブサイトのガラスのバー：[liquid-glass](https://github.com/tombanaszek1-sketch/liquid-glass)、tombanaszek1-sketch作、[MIT](docs/liquid-glass-LICENSE.txt)。
+- ウェブサイトのガラスのバー：[liquid-glass](https://github.com/tombanaszek1-sketch/liquid-glass-skill)、tombanaszek1-sketch作、[MIT](docs/liquid-glass-LICENSE.txt)。
 - 映像とウェブサイトの音楽：[Kevin MacLeod](https://incompetech.com/music/royalty-free/)の「Funkorama」、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。短縮し、遅くし、フィルターをかけました。映像では1秒間、同じ作者・同じライセンスの「Voxel Revolution」も使っています。
 
 ## スターの推移

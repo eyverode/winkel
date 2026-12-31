@@ -78,7 +78,7 @@ A video is slow and quiet, and you don’t want to touch anything else. Winkel p
 
 ## Demo
 
-<a href="https://eyver.top/winkel/film"><img src="docs/film-en.jpg" alt="Winkel" width="100%"></a>
+https://github.com/user-attachments/assets/fc35b07c-ac46-49c9-b30a-1b235dd46282
 
 <sub>24 seconds. It starts muted: turn the sound on. With subtitles in nine languages, on [the website](https://eyver.top/winkel/).</sub>
 

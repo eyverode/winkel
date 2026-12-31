@@ -78,7 +78,7 @@
 
 ## Демо
 
-<a href="https://eyver.top/winkel/film"><img src="docs/film-en.jpg" alt="Winkel" width="100%"></a>
+https://github.com/user-attachments/assets/fc35b07c-ac46-49c9-b30a-1b235dd46282
 
 <sub>24 с, на английском. Видео начинается без звука: включите его. С субтитрами на девяти языках — на [сайте](https://eyver.top/winkel/).</sub>
 
@@ -154,7 +154,7 @@ node --test test/*.test.mjs
 - Имя — в честь [Дитриха Николауса Винкеля](https://en.wikipedia.org/wiki/Dietrich_Nikolaus_Winkel), который в 1814 году построил маятник, ставший метрономом. По-немецки это «угол».
 - Вдохновлено [Per-Tab Audio Control](https://chromewebstore.google.com/detail/per-tab-audio-control/fhbglapkjnbiokdjlfbddcchakgpfijg) и [Global Speed](https://github.com/polywock/globalSpeed). Код написан с нуля и не содержит их кода.
 - Шрифт: [Zalando Sans](https://github.com/zalando/sans), [OFL](extension/ui/zalando-OFL.txt).
-- Стеклянная панель сайта: [liquid-glass](https://github.com/tombanaszek1-sketch/liquid-glass), автор tombanaszek1-sketch, [MIT](docs/liquid-glass-LICENSE.txt).
+- Стеклянная панель сайта: [liquid-glass](https://github.com/tombanaszek1-sketch/liquid-glass-skill), автор tombanaszek1-sketch, [MIT](docs/liquid-glass-LICENSE.txt).
 - Музыка ролика и сайта: «Funkorama», [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), сокращена, замедлена и обработана фильтром. В ролике на одну секунду звучит «Voxel Revolution» того же автора и с той же лицензией.
 
 ## История звёзд

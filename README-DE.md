@@ -78,7 +78,7 @@ Ein Video ist langsam und leise, und sonst soll alles bleiben, wie es ist. Winke
 
 ## Demo
 
-<a href="https://eyver.top/winkel/film"><img src="docs/film-en.jpg" alt="Winkel" width="100%"></a>
+https://github.com/user-attachments/assets/fc35b07c-ac46-49c9-b30a-1b235dd46282
 
 <sub>24 Sekunden, auf Englisch. Startet stumm: Ton einschalten. Mit Untertiteln in neun Sprachen auf [der Website](https://eyver.top/winkel/).</sub>
 
@@ -154,7 +154,7 @@ Fehlermeldungen, Ideen und Korrekturen sind willkommen: Lies [CONTRIBUTING.md](C
 - Der Name ehrt [Dietrich Nikolaus Winkel](https://en.wikipedia.org/wiki/Dietrich_Nikolaus_Winkel), der 1814 das Pendel baute, aus dem das Metronom wurde.
 - Inspiriert von [Per-Tab Audio Control](https://chromewebstore.google.com/detail/per-tab-audio-control/fhbglapkjnbiokdjlfbddcchakgpfijg) und [Global Speed](https://github.com/polywock/globalSpeed). Der Code wurde von Grund auf neu geschrieben und enthält nichts davon.
 - Schrift: [Zalando Sans](https://github.com/zalando/sans), [OFL](extension/ui/zalando-OFL.txt).
-- Die Glasleiste der Website: [liquid-glass](https://github.com/tombanaszek1-sketch/liquid-glass) von tombanaszek1-sketch, [MIT](docs/liquid-glass-LICENSE.txt).
+- Die Glasleiste der Website: [liquid-glass](https://github.com/tombanaszek1-sketch/liquid-glass-skill) von tombanaszek1-sketch, [MIT](docs/liquid-glass-LICENSE.txt).
 - Musik im Film und auf der Website: „Funkorama“ von [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), gekürzt, verlangsamt und gefiltert. Im Film eine Sekunde lang „Voxel Revolution“ vom selben Autor unter derselben Lizenz.
 
 ## Sternverlauf

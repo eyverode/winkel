@@ -78,7 +78,7 @@ Un video va lento y se oye bajito, y no quieres tocar nada más. Winkel pone las
 
 ## Demo
 
-<a href="https://eyver.top/winkel/film"><img src="docs/film-en.jpg" alt="Winkel" width="100%"></a>
+https://github.com/user-attachments/assets/fc35b07c-ac46-49c9-b30a-1b235dd46282
 
 <sub>24 segundos, en inglés. Empieza sin sonido: actívalo. Con subtítulos en nueve idiomas, en [la web](https://eyver.top/winkel/).</sub>
 
@@ -154,7 +154,7 @@ Son bienvenidos los avisos de fallos, las ideas y las correcciones: lee [CONTRIB
 - El nombre honra a [Dietrich Nikolaus Winkel](https://en.wikipedia.org/wiki/Dietrich_Nikolaus_Winkel), que en 1814 construyó el péndulo del que salió el metrónomo. En alemán significa «ángulo».
 - Inspirada en [Per-Tab Audio Control](https://chromewebstore.google.com/detail/per-tab-audio-control/fhbglapkjnbiokdjlfbddcchakgpfijg) y [Global Speed](https://github.com/polywock/globalSpeed). El código se escribió desde cero y no incluye nada del suyo.
 - Letra: [Zalando Sans](https://github.com/zalando/sans), [OFL](extension/ui/zalando-OFL.txt).
-- La barra de vidrio de la web: [liquid-glass](https://github.com/tombanaszek1-sketch/liquid-glass), de tombanaszek1-sketch, [MIT](docs/liquid-glass-LICENSE.txt).
+- La barra de vidrio de la web: [liquid-glass](https://github.com/tombanaszek1-sketch/liquid-glass-skill), de tombanaszek1-sketch, [MIT](docs/liquid-glass-LICENSE.txt).
 - Música de la película y la web: «Funkorama», de [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), recortada, ralentizada y filtrada. En la película, durante un segundo, «Voxel Revolution», del mismo autor y con la misma licencia.
 
 ## Historial de estrellas
