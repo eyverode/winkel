@@ -78,7 +78,7 @@ Une vidéo est lente et presque inaudible, et vous ne voulez rien toucher d’au
 
 ## Démo
 
-<a href="https://eyver.top/winkel/film"><img src="docs/film-en.jpg" alt="Winkel" width="100%"></a>
+https://github.com/user-attachments/assets/fc35b07c-ac46-49c9-b30a-1b235dd46282
 
 <sub>24 secondes, en anglais. La vidéo démarre sans le son : activez-le. Avec des sous-titres en neuf langues sur [le site](https://eyver.top/winkel/).</sub>
 
@@ -154,7 +154,7 @@ Signalements, idées et corrections sont les bienvenus : lisez [CONTRIBUTING.md]
 - Le nom rend hommage à [Dietrich Nikolaus Winkel](https://en.wikipedia.org/wiki/Dietrich_Nikolaus_Winkel), qui construisit en 1814 le pendule devenu le métronome. En allemand, il veut dire « angle ».
 - Inspirée de [Per-Tab Audio Control](https://chromewebstore.google.com/detail/per-tab-audio-control/fhbglapkjnbiokdjlfbddcchakgpfijg) et de [Global Speed](https://github.com/polywock/globalSpeed). Le code a été écrit de zéro et ne contient rien du leur.
 - Police : [Zalando Sans](https://github.com/zalando/sans), [OFL](extension/ui/zalando-OFL.txt).
-- La barre de verre du site : [liquid-glass](https://github.com/tombanaszek1-sketch/liquid-glass), de tombanaszek1-sketch, [MIT](docs/liquid-glass-LICENSE.txt).
+- La barre de verre du site : [liquid-glass](https://github.com/tombanaszek1-sketch/liquid-glass-skill), de tombanaszek1-sketch, [MIT](docs/liquid-glass-LICENSE.txt).
 - Musique du film et du site : « Funkorama » de [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), raccourcie, ralentie et filtrée. Dans le film, pendant une seconde, « Voxel Revolution », du même auteur et sous la même licence.
 
 ## Historique des étoiles
