@@ -1,0 +1,11 @@
+node_modules/
+*.crx
+*.zip
+graphify-out/
+.graphifyignore
+test/chrome/node_modules/
+marca/video/salida/
+marca/video/film.html
+marca/video/banner.html
+marca/competencia.md
+marca/propuestas/

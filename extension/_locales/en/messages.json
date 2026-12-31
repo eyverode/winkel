@@ -1,0 +1,197 @@
+{
+ "description": {
+  "message": "Two angles: one for speed, one for volume. Set each tab apart, boost it to 600 % and keep every other site out of it."
+ },
+ "cmd_faster": {
+  "message": "Faster"
+ },
+ "cmd_slower": {
+  "message": "Slower"
+ },
+ "cmd_swap": {
+  "message": "Normal speed, or back to yours"
+ },
+ "cmd_louder": {
+  "message": "Louder"
+ },
+ "cmd_softer": {
+  "message": "Quieter"
+ },
+ "cmd_mute": {
+  "message": "Mute or unmute the tab"
+ },
+ "cmd_back": {
+  "message": "Back 10 seconds"
+ },
+ "cmd_ahead": {
+  "message": "Ahead 10 seconds"
+ },
+ "cmd_loop": {
+  "message": "Loop: start, end, off"
+ },
+ "play": {
+  "message": "Play"
+ },
+ "tone": {
+  "message": "Tone"
+ },
+ "tabs": {
+  "message": "Tabs"
+ },
+ "speed": {
+  "message": "speed"
+ },
+ "volume": {
+  "message": "volume"
+ },
+ "pitch": {
+  "message": "Keep pitch"
+ },
+ "remember": {
+  "message": "Remember here"
+ },
+ "time": {
+  "message": "Position"
+ },
+ "back": {
+  "message": "Back 10 seconds"
+ },
+ "ahead": {
+  "message": "Ahead 10 seconds"
+ },
+ "toggle": {
+  "message": "Play or pause"
+ },
+ "loop_from": {
+  "message": "Loop"
+ },
+ "loop_to": {
+  "message": "…to here"
+ },
+ "loop_off": {
+  "message": "End loop"
+ },
+ "live": {
+  "message": "Live"
+ },
+ "left_title": {
+  "message": "Time left at this speed"
+ },
+ "nothing": {
+  "message": "No player on this page yet. Volume and tone work anyway."
+ },
+ "closed": {
+  "message": "Chrome keeps extensions out of this page. Volume and tone may still work."
+ },
+ "framed": {
+  "message": "The player belongs to $X$.",
+  "placeholders": {
+   "x": {
+    "content": "$1"
+   }
+  }
+ },
+ "allow": {
+  "message": "Let Winkel in"
+ },
+ "bass": {
+  "message": "bass"
+ },
+ "treble": {
+  "message": "treble"
+ },
+ "balance": {
+  "message": "balance"
+ },
+ "left": {
+  "message": "$X$ left",
+  "placeholders": {
+   "x": {
+    "content": "$1"
+   }
+  }
+ },
+ "right": {
+  "message": "$X$ right",
+  "placeholders": {
+   "x": {
+    "content": "$1"
+   }
+  }
+ },
+ "centre": {
+  "message": "0"
+ },
+ "voice": {
+  "message": "Voice"
+ },
+ "voice_is": {
+  "message": "Brings speech forward"
+ },
+ "night": {
+  "message": "Night"
+ },
+ "night_is": {
+  "message": "Whispers up, explosions down"
+ },
+ "mono": {
+  "message": "Mono"
+ },
+ "mono_is": {
+  "message": "Everything in both ears"
+ },
+ "flat": {
+  "message": "Back to flat"
+ },
+ "none": {
+  "message": "No tab is making a sound."
+ },
+ "this_tab": {
+  "message": "This tab"
+ },
+ "mute": {
+  "message": "Mute"
+ },
+ "solo": {
+  "message": "Solo"
+ },
+ "sleep": {
+  "message": "Pause this tab in"
+ },
+ "sleeping": {
+  "message": "This tab pauses in $X$ min",
+  "placeholders": {
+   "x": {
+    "content": "$1"
+   }
+  }
+ },
+ "minutes": {
+  "message": "$X$ min",
+  "placeholders": {
+   "x": {
+    "content": "$1"
+   }
+  }
+ },
+ "awake": {
+  "message": "Cancel"
+ },
+ "remembered": {
+  "message": "$X$ will open at this speed.",
+  "placeholders": {
+   "x": {
+    "content": "$1"
+   }
+  }
+ },
+ "err_closed": {
+  "message": "Chrome doesn’t let extensions change this page."
+ },
+ "err_busy": {
+  "message": "Another extension already has this tab’s sound."
+ },
+ "err_sound": {
+  "message": "Click Winkel’s icon on this tab once and try again."
+ }
+}

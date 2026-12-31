@@ -1,0 +1,51 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Winkel</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<div id="shell">
+<main>
+  <section id="play" role="tabpanel">
+    <div id="hero">
+      <button class="half" id="speed" role="slider" aria-valuemin="0.25" aria-valuemax="4"></button>
+      <button class="half" id="volume" role="slider" aria-valuemin="0" aria-valuemax="600"></button>
+    </div>
+    <div class="read">
+      <label><input id="speed-in" inputmode="decimal" autocomplete="off" spellcheck="false"><span data-t="speed"></span></label>
+      <label><input id="volume-in" inputmode="numeric" autocomplete="off" spellcheck="false"><span data-t="volume"></span></label>
+    </div>
+    <div id="deck">
+      <input type="range" id="time" min="0" max="1000" value="0">
+      <div class="keys">
+        <button id="back" class="key"><svg viewBox="0 0 24 24"><path d="M11 6 4 12l7 6zM20 6l-7 6 7 6z"/></svg></button>
+        <button id="toggle" class="key big"><svg viewBox="0 0 24 24"><path class="p" d="M7 4.5v15L20 12z"/><path class="q" d="M6 5h4.5v14H6zM13.5 5H18v14h-4.5z"/></svg></button>
+        <button id="ahead" class="key"><svg viewBox="0 0 24 24"><path d="m13 6 7 6-7 6zM4 6l7 6-7 6z"/></svg></button>
+        <button id="loop" class="chip"></button>
+        <output id="clock"></output>
+      </div>
+    </div>
+    <p id="note" hidden><span></span> <button class="chip" id="allow" hidden></button></p>
+    <div class="chips"><label><input type="checkbox" id="pitch"><span data-t="pitch"></span></label><label id="keep"><input type="checkbox" id="remember"><span data-t="remember"></span></label></div>
+  </section>
+  <section id="tone" role="tabpanel" hidden>
+    <div class="needles">
+      <button class="needle-box" id="bass" role="slider" aria-valuemin="-12" aria-valuemax="12"></button>
+      <button class="needle-box" id="treble" role="slider" aria-valuemin="-12" aria-valuemax="12"></button>
+      <button class="needle-box" id="balance" role="slider" aria-valuemin="-100" aria-valuemax="100"></button>
+    </div>
+    <ul class="ways">
+      <li><label><input type="checkbox" id="voice"><b data-t="voice"></b><span data-t="voice_is"></span></label></li>
+      <li><label><input type="checkbox" id="night"><b data-t="night"></b><span data-t="night_is"></span></label></li>
+      <li><label><input type="checkbox" id="mono"><b data-t="mono"></b><span data-t="mono_is"></span></label></li>
+    </ul>
+    <button class="chip" id="flat" data-t="flat"></button>
+  </section>
+  <section id="tabs" role="tabpanel" hidden>
+    <ul id="list"></ul>
+    <p id="none" data-t="none" hidden></p>
+    <div class="sleep"><p id="sleep-says"></p><div class="chips" id="sleep"></div></div>
+  </section>
+</main>
+<p id="say" role="status" aria-live="polite"></p>
+<nav role="tablist"><i></i><button role="tab" data-go="play" data-t="play"></button><button role="tab" data-go="tone" data-t="tone"></button><button role="tab" data-go="tabs" data-t="tabs"></button></nav>
+</div>
+<script type="module" src="popup.js"></script>
+</body></html>

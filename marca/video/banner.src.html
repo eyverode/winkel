@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>Winkel</title>
+<style>@font-face{font-family:Z;src:url(/*FONT*/);font-weight:200 900}html,body{margin:0;background:transparent}canvas{display:block;width:1280px;height:400px}</style>
+<canvas width="1280" height="400"></canvas>
+<script>
+// README banner, 8 s loop. Frame 0 is already the whole picture; then the two angles of the W are pulled open, one after the other.
+const DUR=window.DUR=8,W=1280,H=400,A='#c8baff',B='#190d3b',M='#7a5fe6',g=document.querySelector('canvas').getContext('2d');
+window.listo=Promise.all([document.fonts.load('800 100px Z'),document.fonts.load('650 30px Z')]);
+const cl=x=>Math.max(0,Math.min(1,x)),u=(t,a,b)=>cl((t-a)/(b-a)),io=x=>x<.5?4*x**3:1-(-2*x+2)**3/2,mix=(a,b,k)=>a+(b-a)*k;
+const T=(s,x,y,z,w,al='left')=>{g.font=`${w} ${z}px Z`;g.letterSpacing=-.058*z+'px';g.textAlign=al;g.fillText(s,x,y)};
+window.render=t=>{t%=DUR;g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,W,H);g.save();g.beginPath();g.roundRect(0,0,W,H,28);g.clip();g.fillStyle=A;g.fillRect(0,0,W,H);
+ const a=io(u(t,.9,2.1))-io(u(t,6,7.2)),b=io(u(t,2.7,3.9))-io(u(t,6.2,7.4));
+ const speed=2**(mix(.5,.75,a)*4-2),vol=Math.round(mix(100,300,b)/10)*10,x0=842,x1=1096,top=44,foot=268;
+ g.strokeStyle=B;g.lineWidth=36;g.lineJoin='bevel';for(const[x,k]of[[x0,mix(43,59,a)],[x1,mix(43,66,b)]]){g.beginPath();g.moveTo(x-k,top);g.lineTo(x,foot);g.lineTo(x+k,top);g.stroke()}
+ const room=mix(43,59,a)-26,ph=t*Math.PI+a*(t-1.5)*0;g.strokeStyle=M;g.lineWidth=7;g.lineCap='round';g.beginPath();g.moveTo(x0,204);g.lineTo(x0+Math.sin(ph*2)*room,top+12);g.stroke();
+ g.fillStyle=B;T('Winkel',50,214,196,800);T('Open the angle.',60,290,46,700);
+ T((Math.round(speed*10)/10)+'×',x0,336,58,800,'center');T(vol+'%',x1,336,58,800,'center');g.letterSpacing='-.5px';g.font='600 21px Z';g.fillText('speed',x0,364);g.fillText('volume',x1,364);
+ g.restore()};
+</script>

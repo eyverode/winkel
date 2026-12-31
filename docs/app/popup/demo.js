@@ -1,0 +1,49 @@
+// The website's panel is the extension's own, file by file. Only Chrome is missing here, so this stands in for it:
+// a song of this page plays the part of the tab, and it goes through the same sound chain the extension uses.
+(() => {
+  const TEXT = {"en":{"description":{"message":"Two angles: one for speed, one for volume. Set each tab apart, boost it to 600 % and keep every other site out of it."},"cmd_faster":{"message":"Faster"},"cmd_slower":{"message":"Slower"},"cmd_swap":{"message":"Normal speed, or back to yours"},"cmd_louder":{"message":"Louder"},"cmd_softer":{"message":"Quieter"},"cmd_mute":{"message":"Mute or unmute the tab"},"cmd_back":{"message":"Back 10 seconds"},"cmd_ahead":{"message":"Ahead 10 seconds"},"cmd_loop":{"message":"Loop: start, end, off"},"play":{"message":"Play"},"tone":{"message":"Tone"},"tabs":{"message":"Tabs"},"speed":{"message":"speed"},"volume":{"message":"volume"},"pitch":{"message":"Keep pitch"},"remember":{"message":"Remember here"},"time":{"message":"Position"},"back":{"message":"Back 10 seconds"},"ahead":{"message":"Ahead 10 seconds"},"toggle":{"message":"Play or pause"},"loop_from":{"message":"Loop"},"loop_to":{"message":"…to here"},"loop_off":{"message":"End loop"},"live":{"message":"Live"},"left_title":{"message":"Time left at this speed"},"nothing":{"message":"No player on this page yet. Volume and tone work anyway."},"closed":{"message":"Chrome keeps extensions out of this page. Volume and tone may still work."},"framed":{"message":"The player belongs to $X$.","placeholders":{"x":{"content":"$1"}}},"allow":{"message":"Let Winkel in"},"bass":{"message":"bass"},"treble":{"message":"treble"},"balance":{"message":"balance"},"left":{"message":"$X$ left","placeholders":{"x":{"content":"$1"}}},"right":{"message":"$X$ right","placeholders":{"x":{"content":"$1"}}},"centre":{"message":"0"},"voice":{"message":"Voice"},"voice_is":{"message":"Brings speech forward"},"night":{"message":"Night"},"night_is":{"message":"Whispers up, explosions down"},"mono":{"message":"Mono"},"mono_is":{"message":"Everything in both ears"},"flat":{"message":"Back to flat"},"none":{"message":"No tab is making a sound."},"this_tab":{"message":"This tab"},"mute":{"message":"Mute"},"solo":{"message":"Solo"},"sleep":{"message":"Pause this tab in"},"sleeping":{"message":"This tab pauses in $X$ min","placeholders":{"x":{"content":"$1"}}},"minutes":{"message":"$X$ min","placeholders":{"x":{"content":"$1"}}},"awake":{"message":"Cancel"},"remembered":{"message":"$X$ will open at this speed.","placeholders":{"x":{"content":"$1"}}},"err_closed":{"message":"Chrome doesn’t let extensions change this page."},"err_busy":{"message":"Another extension already has this tab’s sound."},"err_sound":{"message":"Click Winkel’s icon on this tab once and try again."}},"es":{"description":{"message":"Dos ángulos: uno para la velocidad y otro para el volumen. Cada pestaña por su lado, hasta el 600 %, sin meterse en las demás webs."},"cmd_faster":{"message":"Más rápido"},"cmd_slower":{"message":"Más lento"},"cmd_swap":{"message":"Velocidad normal, o vuelve a la tuya"},"cmd_louder":{"message":"Más volumen"},"cmd_softer":{"message":"Menos volumen"},"cmd_mute":{"message":"Silenciar la pestaña o devolverle el sonido"},"cmd_back":{"message":"Atrás 10 segundos"},"cmd_ahead":{"message":"Adelante 10 segundos"},"cmd_loop":{"message":"Bucle: inicio, fin, quitar"},"play":{"message":"Tocar"},"tone":{"message":"Tono"},"tabs":{"message":"Pestañas"},"speed":{"message":"velocidad"},"volume":{"message":"volumen"},"pitch":{"message":"Mantener tono"},"remember":{"message":"Recordar aquí"},"time":{"message":"Posición"},"back":{"message":"Atrás 10 segundos"},"ahead":{"message":"Adelante 10 segundos"},"toggle":{"message":"Reproducir o pausar"},"loop_from":{"message":"Bucle"},"loop_to":{"message":"…hasta aquí"},"loop_off":{"message":"Quitar"},"live":{"message":"En vivo"},"left_title":{"message":"Lo que queda a esta velocidad"},"nothing":{"message":"Aún no hay reproductor en esta página. El volumen y el tono funcionan igual."},"closed":{"message":"Chrome no deja entrar extensiones en esta página. El volumen y el tono quizá funcionen."},"framed":{"message":"El reproductor es de $X$.","placeholders":{"x":{"content":"$1"}}},"allow":{"message":"Dejar entrar a Winkel"},"bass":{"message":"graves"},"treble":{"message":"agudos"},"balance":{"message":"balance"},"left":{"message":"$X$ izq.","placeholders":{"x":{"content":"$1"}}},"right":{"message":"$X$ der.","placeholders":{"x":{"content":"$1"}}},"centre":{"message":"0"},"voice":{"message":"Voz"},"voice_is":{"message":"Acerca lo que se habla"},"night":{"message":"Noche"},"night_is":{"message":"Sube susurros, baja explosiones"},"mono":{"message":"Mono"},"mono_is":{"message":"Todo en los dos oídos"},"flat":{"message":"Dejarlo plano"},"none":{"message":"Ninguna pestaña está sonando."},"this_tab":{"message":"Esta pestaña"},"mute":{"message":"Silenciar"},"solo":{"message":"Solo"},"sleep":{"message":"Pausar esta pestaña en"},"sleeping":{"message":"Esta pestaña se pausa en $X$ min","placeholders":{"x":{"content":"$1"}}},"minutes":{"message":"$X$ min","placeholders":{"x":{"content":"$1"}}},"awake":{"message":"Cancelar"},"remembered":{"message":"$X$ se abrirá a esta velocidad.","placeholders":{"x":{"content":"$1"}}},"err_closed":{"message":"Chrome no deja que las extensiones cambien esta página."},"err_busy":{"message":"Otra extensión ya tiene el sonido de esta pestaña."},"err_sound":{"message":"Pulsa el icono de Winkel una vez en esta pestaña y prueba otra vez."}}}, es = new URLSearchParams(location.search).get('lang') === 'es', lang = es ? 'es' : 'en';
+  const FLAT = { speed: 1, volume: 100, bass: 0, treble: 0, balance: 0, voice: false, night: false, mono: false, pitch: true };
+  const song = new Audio('../../song.mp3'); song.loop = true; song.preload = 'metadata';
+  let ctx, road, loop = null, solo = null, muted = false, quiet = false, sleep = null; const listeners = [], state = {}, others = [];
+  const tabs = [
+    { id: 1, title: 'Winkel', url: 'https://eyver.top/winkel/', audible: true, windowId: 1, mutedInfo: { muted: false } },
+    { id: 2, title: es ? 'Clase 4: Derivadas' : 'Lecture 4: Derivatives', url: 'https://lectures.example/4', audible: true, windowId: 1, mutedInfo: { muted: false } },
+    { id: 3, title: es ? 'Lo-fi para dormir' : 'Lo-fi to fall asleep to', url: 'https://lofi.example/', audible: true, windowId: 1, mutedInfo: { muted: false } },
+  ];
+  const now = () => ({ ...FLAT, ...state.t1 });
+  const apply = () => { song.playbackRate = Math.min(16, Math.max(.07, now().speed)); song.preservesPitch = now().pitch; road?.set(now()); road?.mute(muted || tabs[0].mutedInfo.muted); };
+  const wire = async () => {
+    if (!ctx) {
+      ctx = new AudioContext();
+      const { chain } = await import('../sound/chain.js');
+      road = chain(ctx); ctx.createMediaElementSource(song).connect(road.input); road.output.connect(ctx.destination);
+    }
+    apply(); await ctx.resume();
+  };
+  const play = async on => { if (on) { await wire(); await song.play(); } else song.pause(); others.forEach(f => f()); };
+  const set = patch => { state.t1 = { ...now(), ...patch }; apply(); const c = { t1: { newValue: state.t1 } }; listeners.forEach(f => f(c)); others.forEach(f => f()); return { state: state.t1 }; };
+  song.ontimeupdate = () => { if (loop?.to && song.currentTime >= loop.to) song.currentTime = loop.from; };
+  const page = async (what, v) => {
+    if (what === 'toggle') await play(song.paused);
+    if (what === 'seek') song.currentTime = Math.max(0, Math.min(song.duration - .1, song.currentTime + v));
+    if (what === 'go') song.currentTime = v * song.duration;
+    if (what === 'loop') loop = !loop ? { from: song.currentTime, to: null } : loop.to === null && song.currentTime > loop.from + .2 ? { ...loop, to: song.currentTime } : null;
+    return [{ count: 1, now: { paused: song.paused, at: song.currentTime, length: song.duration || 38 }, loop, frames: [] }];
+  };
+  const does = {
+    set: m => set(m.patch), page: m => page(m.what, m.value), remember: () => true,
+    solo: m => { solo = solo?.tab === m.tab ? null : { tab: m.tab, muted: tabs.filter(t => t.id !== m.tab).map(t => t.id) }; tabs.forEach(t => { t.mutedInfo.muted = Boolean(solo && t.id !== m.tab); }); state.solo = solo ?? undefined; apply(); },
+    sleep: m => { clearTimeout(sleep?.id); sleep = m.minutes ? { scheduledTime: Date.now() + m.minutes * 6e4, id: setTimeout(() => { play(false); sleep = null; }, m.minutes * 6e4) } : null; },
+  };
+  const nothing = async () => {};
+  window.chrome = {
+    i18n: { getMessage: (k, a = []) => { const m = TEXT[lang][k]; return m ? m.message.replace(/\$\w+\$/g, () => a[0] ?? '') : ''; }, getUILanguage: () => lang },
+    runtime: { sendMessage: async m => ({ value: await does[m.do]?.(m) }) },
+    storage: { session: { get: async k => k === 'panel' ? { panel: 'demo' } : k ? { [k]: state[k] } : { ...state }, remove: nothing, onChanged: { addListener: f => listeners.push(f) } }, local: { get: async () => ({}) } },
+    tabs: { query: async q => q.active ? [tabs[0]] : tabs, update: async (id, p) => { if ('muted' in p) { tabs.find(t => t.id === id).mutedInfo.muted = p.muted; apply(); } } },
+    windows: { update: nothing }, alarms: { get: async () => sleep }, permissions: { contains: async () => true, request: async () => true, remove: nothing },
+  };
+  // “Sound off” on the website also silences the panel's ticks
+  const Osc = window.OscillatorNode; window.OscillatorNode = function (...a) { if (quiet) throw new Error('quiet'); return new Osc(...a); };
+  window.demo = { get: now, set, play, get on() { return !song.paused; }, hush(on) { quiet = muted = on; apply(); }, listen: f => others.push(f), show: v => document.querySelector(`[data-go=${v}]`)?.click() };
+})();

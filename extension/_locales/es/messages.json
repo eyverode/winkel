@@ -1,0 +1,197 @@
+{
+ "description": {
+  "message": "Dos ángulos: uno para la velocidad y otro para el volumen. Cada pestaña por su lado, hasta el 600 %, sin meterse en las demás webs."
+ },
+ "cmd_faster": {
+  "message": "Más rápido"
+ },
+ "cmd_slower": {
+  "message": "Más lento"
+ },
+ "cmd_swap": {
+  "message": "Velocidad normal, o vuelve a la tuya"
+ },
+ "cmd_louder": {
+  "message": "Más volumen"
+ },
+ "cmd_softer": {
+  "message": "Menos volumen"
+ },
+ "cmd_mute": {
+  "message": "Silenciar la pestaña o devolverle el sonido"
+ },
+ "cmd_back": {
+  "message": "Atrás 10 segundos"
+ },
+ "cmd_ahead": {
+  "message": "Adelante 10 segundos"
+ },
+ "cmd_loop": {
+  "message": "Bucle: inicio, fin, quitar"
+ },
+ "play": {
+  "message": "Tocar"
+ },
+ "tone": {
+  "message": "Tono"
+ },
+ "tabs": {
+  "message": "Pestañas"
+ },
+ "speed": {
+  "message": "velocidad"
+ },
+ "volume": {
+  "message": "volumen"
+ },
+ "pitch": {
+  "message": "Mantener tono"
+ },
+ "remember": {
+  "message": "Recordar aquí"
+ },
+ "time": {
+  "message": "Posición"
+ },
+ "back": {
+  "message": "Atrás 10 segundos"
+ },
+ "ahead": {
+  "message": "Adelante 10 segundos"
+ },
+ "toggle": {
+  "message": "Reproducir o pausar"
+ },
+ "loop_from": {
+  "message": "Bucle"
+ },
+ "loop_to": {
+  "message": "…hasta aquí"
+ },
+ "loop_off": {
+  "message": "Quitar"
+ },
+ "live": {
+  "message": "En vivo"
+ },
+ "left_title": {
+  "message": "Lo que queda a esta velocidad"
+ },
+ "nothing": {
+  "message": "Aún no hay reproductor en esta página. El volumen y el tono funcionan igual."
+ },
+ "closed": {
+  "message": "Chrome no deja entrar extensiones en esta página. El volumen y el tono quizá funcionen."
+ },
+ "framed": {
+  "message": "El reproductor es de $X$.",
+  "placeholders": {
+   "x": {
+    "content": "$1"
+   }
+  }
+ },
+ "allow": {
+  "message": "Dejar entrar a Winkel"
+ },
+ "bass": {
+  "message": "graves"
+ },
+ "treble": {
+  "message": "agudos"
+ },
+ "balance": {
+  "message": "balance"
+ },
+ "left": {
+  "message": "$X$ izq.",
+  "placeholders": {
+   "x": {
+    "content": "$1"
+   }
+  }
+ },
+ "right": {
+  "message": "$X$ der.",
+  "placeholders": {
+   "x": {
+    "content": "$1"
+   }
+  }
+ },
+ "centre": {
+  "message": "0"
+ },
+ "voice": {
+  "message": "Voz"
+ },
+ "voice_is": {
+  "message": "Acerca lo que se habla"
+ },
+ "night": {
+  "message": "Noche"
+ },
+ "night_is": {
+  "message": "Sube susurros, baja explosiones"
+ },
+ "mono": {
+  "message": "Mono"
+ },
+ "mono_is": {
+  "message": "Todo en los dos oídos"
+ },
+ "flat": {
+  "message": "Dejarlo plano"
+ },
+ "none": {
+  "message": "Ninguna pestaña está sonando."
+ },
+ "this_tab": {
+  "message": "Esta pestaña"
+ },
+ "mute": {
+  "message": "Silenciar"
+ },
+ "solo": {
+  "message": "Solo"
+ },
+ "sleep": {
+  "message": "Pausar esta pestaña en"
+ },
+ "sleeping": {
+  "message": "Esta pestaña se pausa en $X$ min",
+  "placeholders": {
+   "x": {
+    "content": "$1"
+   }
+  }
+ },
+ "minutes": {
+  "message": "$X$ min",
+  "placeholders": {
+   "x": {
+    "content": "$1"
+   }
+  }
+ },
+ "awake": {
+  "message": "Cancelar"
+ },
+ "remembered": {
+  "message": "$X$ se abrirá a esta velocidad.",
+  "placeholders": {
+   "x": {
+    "content": "$1"
+   }
+  }
+ },
+ "err_closed": {
+  "message": "Chrome no deja que las extensiones cambien esta página."
+ },
+ "err_busy": {
+  "message": "Otra extensión ya tiene el sonido de esta pestaña."
+ },
+ "err_sound": {
+  "message": "Pulsa el icono de Winkel una vez en esta pestaña y prueba otra vez."
+ }
+}

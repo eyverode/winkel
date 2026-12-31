@@ -1,0 +1,95 @@
+{
+  "manifest_version": 3,
+  "name": "Winkel",
+  "version": "1.0.0",
+  "description": "__MSG_description__",
+  "default_locale": "en",
+  "minimum_chrome_version": "127",
+  "homepage_url": "https://eyver.top/winkel/",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "offscreen",
+    "alarms",
+    "tabCapture",
+    "tabs"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "popup/popup.html"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "background": {
+    "service_worker": "bg/worker.js",
+    "type": "module"
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png"
+    }
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+W"
+      }
+    },
+    "faster": {
+      "suggested_key": {
+        "default": "Alt+Shift+Period"
+      },
+      "description": "__MSG_cmd_faster__"
+    },
+    "slower": {
+      "suggested_key": {
+        "default": "Alt+Shift+Comma"
+      },
+      "description": "__MSG_cmd_slower__"
+    },
+    "swap": {
+      "suggested_key": {
+        "default": "Alt+Shift+0"
+      },
+      "description": "__MSG_cmd_swap__"
+    },
+    "louder": {
+      "description": "__MSG_cmd_louder__"
+    },
+    "softer": {
+      "description": "__MSG_cmd_softer__"
+    },
+    "mute": {
+      "description": "__MSG_cmd_mute__"
+    },
+    "back": {
+      "description": "__MSG_cmd_back__"
+    },
+    "ahead": {
+      "description": "__MSG_cmd_ahead__"
+    },
+    "loop": {
+      "description": "__MSG_cmd_loop__"
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:"
+  }
+}
