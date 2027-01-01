@@ -155,7 +155,7 @@ node --test test/*.test.mjs
 - Вдохновлено [Per-Tab Audio Control](https://chromewebstore.google.com/detail/per-tab-audio-control/fhbglapkjnbiokdjlfbddcchakgpfijg) и [Global Speed](https://github.com/polywock/globalSpeed). Код написан с нуля и не содержит их кода.
 - Шрифт: [Zalando Sans](https://github.com/zalando/sans), [OFL](extension/ui/zalando-OFL.txt).
 - Стеклянная панель сайта: [liquid-glass](https://github.com/tombanaszek1-sketch/liquid-glass-skill), автор tombanaszek1-sketch, [MIT](docs/liquid-glass-LICENSE.txt).
-- Музыка ролика и сайта: «Funkorama», [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), сокращена, замедлена и обработана фильтром. В ролике на одну секунду звучит «Voxel Revolution» того же автора и с той же лицензией.
+- Музыка ролика и сайта: «Funkorama», [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), сокращена, замедлена и обработана фильтром. В ролике на одну секунду звучит «Voxel Revolution» того же автора и с той же лицензией. Закадровый голос создан в ElevenLabs.
 
 ## История звёзд
 

@@ -155,7 +155,7 @@ Signalements, idées et corrections sont les bienvenus : lisez [CONTRIBUTING.md]
 - Inspirée de [Per-Tab Audio Control](https://chromewebstore.google.com/detail/per-tab-audio-control/fhbglapkjnbiokdjlfbddcchakgpfijg) et de [Global Speed](https://github.com/polywock/globalSpeed). Le code a été écrit de zéro et ne contient rien du leur.
 - Police : [Zalando Sans](https://github.com/zalando/sans), [OFL](extension/ui/zalando-OFL.txt).
 - La barre de verre du site : [liquid-glass](https://github.com/tombanaszek1-sketch/liquid-glass-skill), de tombanaszek1-sketch, [MIT](docs/liquid-glass-LICENSE.txt).
-- Musique du film et du site : « Funkorama » de [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), raccourcie, ralentie et filtrée. Dans le film, pendant une seconde, « Voxel Revolution », du même auteur et sous la même licence.
+- Musique du film et du site : « Funkorama » de [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), raccourcie, ralentie et filtrée. Dans le film, pendant une seconde, « Voxel Revolution », du même auteur et sous la même licence. Narration réalisée avec ElevenLabs.
 
 ## Historique des étoiles
 

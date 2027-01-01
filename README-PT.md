@@ -155,7 +155,7 @@ Avisos de falhas, ideias e correções são bem-vindos: leia o [CONTRIBUTING.md]
 - Inspirada em [Per-Tab Audio Control](https://chromewebstore.google.com/detail/per-tab-audio-control/fhbglapkjnbiokdjlfbddcchakgpfijg) e [Global Speed](https://github.com/polywock/globalSpeed). O código foi escrito do zero e não inclui nada do deles.
 - Fonte: [Zalando Sans](https://github.com/zalando/sans), [OFL](extension/ui/zalando-OFL.txt).
 - A barra de vidro do site: [liquid-glass](https://github.com/tombanaszek1-sketch/liquid-glass-skill), de tombanaszek1-sketch, [MIT](docs/liquid-glass-LICENSE.txt).
-- Música do filme e do site: “Funkorama”, de [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), encurtada, desacelerada e filtrada. No filme, por um segundo, “Voxel Revolution”, do mesmo autor e com a mesma licença.
+- Música do filme e do site: “Funkorama”, de [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), encurtada, desacelerada e filtrada. No filme, por um segundo, “Voxel Revolution”, do mesmo autor e com a mesma licença. Narração feita com ElevenLabs.
 
 ## Histórico de estrelas
 

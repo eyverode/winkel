@@ -80,7 +80,7 @@
 
 https://github.com/user-attachments/assets/fc35b07c-ac46-49c9-b30a-1b235dd46282
 
-<sub>24초, 화면 글자는 영어. 처음에는 음소거 상태이니 소리를 켜세요. 9개 언어 자막은 [웹사이트](https://eyver.top/winkel/)에서 볼 수 있습니다.</sub>
+<sub>24초, 영어 음성. 처음에는 음소거 상태이니 소리를 켜세요. 9개 언어 자막은 [웹사이트](https://eyver.top/winkel/)에서 볼 수 있습니다.</sub>
 
 ## 스크린샷
 
@@ -155,7 +155,7 @@ node --test test/*.test.mjs
 - [Per-Tab Audio Control](https://chromewebstore.google.com/detail/per-tab-audio-control/fhbglapkjnbiokdjlfbddcchakgpfijg)와 [Global Speed](https://github.com/polywock/globalSpeed)에서 영감을 받았습니다. 코드는 처음부터 새로 썼으며 그들의 코드는 들어 있지 않습니다.
 - 글꼴: [Zalando Sans](https://github.com/zalando/sans), [OFL](extension/ui/zalando-OFL.txt).
 - 웹사이트의 유리 막대: [liquid-glass](https://github.com/tombanaszek1-sketch/liquid-glass-skill), tombanaszek1-sketch 제작, [MIT](docs/liquid-glass-LICENSE.txt).
-- 영상과 웹사이트 음악: [Kevin MacLeod](https://incompetech.com/music/royalty-free/)의 “Funkorama”, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 줄이고, 늦추고, 필터를 걸었습니다. 영상에서는 1초 동안 같은 작곡가, 같은 라이선스의 “Voxel Revolution”도 나옵니다.
+- 영상과 웹사이트 음악: [Kevin MacLeod](https://incompetech.com/music/royalty-free/)의 “Funkorama”, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 줄이고, 늦추고, 필터를 걸었습니다. 영상에서는 1초 동안 같은 작곡가, 같은 라이선스의 “Voxel Revolution”도 나옵니다. 내레이션은 ElevenLabs로 만들었습니다.
 
 ## 스타 기록
 

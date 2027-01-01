@@ -80,7 +80,7 @@
 
 https://github.com/user-attachments/assets/fc35b07c-ac46-49c9-b30a-1b235dd46282
 
-<sub>时长 24 秒，画面文字为英语。默认静音播放，请打开声音。[网站上](https://eyver.top/winkel/)有九种语言的字幕。</sub>
+<sub>时长 24 秒，英语配音。默认静音播放，请打开声音。[网站上](https://eyver.top/winkel/)有九种语言的字幕。</sub>
 
 ## 截图
 
@@ -155,7 +155,7 @@ node --test test/*.test.mjs
 - 灵感来自 [Per-Tab Audio Control](https://chromewebstore.google.com/detail/per-tab-audio-control/fhbglapkjnbiokdjlfbddcchakgpfijg) 和 [Global Speed](https://github.com/polywock/globalSpeed)。代码从零编写，不含它们的任何代码。
 - 字体：[Zalando Sans](https://github.com/zalando/sans)，[OFL](extension/ui/zalando-OFL.txt)。
 - 网站的玻璃导航栏：[liquid-glass](https://github.com/tombanaszek1-sketch/liquid-glass-skill)，作者 tombanaszek1-sketch，[MIT](docs/liquid-glass-LICENSE.txt)。
-- 影片和网站的音乐：[Kevin MacLeod](https://incompetech.com/music/royalty-free/) 的 “Funkorama”，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，经过剪短、放慢和滤波。影片中有一秒使用同一作者、同一许可的 “Voxel Revolution”。
+- 影片和网站的音乐：[Kevin MacLeod](https://incompetech.com/music/royalty-free/) 的 “Funkorama”，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，经过剪短、放慢和滤波。影片中有一秒使用同一作者、同一许可的 “Voxel Revolution”。旁白由 ElevenLabs 制作。
 
 ## 星标历史
 

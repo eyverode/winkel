@@ -1,0 +1,110 @@
+{
+ "titulo": "Winkel, English voice-over",
+ "voz": {
+  "modo": "off",
+  "confirmado": "English voice only (2026-12-31)",
+  "idioma": "en",
+  "modelo": "eleven_v4",
+  "formato": "mp3_44100_128",
+  "ajustes": {
+   "stability": 0.45,
+   "similarity": 0.75
+  }
+ },
+ "pronuncia": {
+  "Winkel": "VIN-kel"
+ },
+ "reparto": {
+  "V": {
+   "voice_id": "EkK5I93UQWFDigLMpZcX",
+   "origen": "biblioteca",
+   "caracter": "deep, a lecturer"
+  }
+ },
+ "escenas": [
+  {
+   "id": "e1",
+   "t": [
+    0.5,
+    5.0
+   ],
+   "lineas": [
+    {
+     "quien": "V",
+     "texto": "This is lecture four. It is slow, and it is very quiet.",
+     "direccion": "slow, flat, professor"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "t": [
+    5.6,
+    8.5
+   ],
+   "lineas": [
+    {
+     "quien": "V",
+     "texto": "Now it moves faster, in the same voice.",
+     "direccion": "livelier"
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "t": [
+    9.0,
+    11.7
+   ],
+   "lineas": [
+    {
+     "quien": "V",
+     "texto": "Now it is louder, and it never clips.",
+     "direccion": "strong, sure"
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "t": [
+    12.4,
+    15.6
+   ],
+   "lineas": [
+    {
+     "quien": "V",
+     "texto": "Now the voice is clear and close.",
+     "direccion": "crisp, close"
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "t": [
+    15.9,
+    18.1
+   ],
+   "lineas": [
+    {
+     "quien": "V",
+     "texto": "Keep just this one tab.",
+     "direccion": "intimate"
+    }
+   ]
+  },
+  {
+   "id": "e6",
+   "t": [
+    19.0,
+    22.7
+   ],
+   "lineas": [
+    {
+     "quien": "V",
+     "texto": "Winkel. Every tab, at your own speed.",
+     "direccion": "warm, confident"
+    }
+   ]
+  }
+ ]
+}

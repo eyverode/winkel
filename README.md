@@ -155,7 +155,7 @@ Bug reports, ideas and fixes are welcome: read [CONTRIBUTING.md](CONTRIBUTING.md
 - Inspired by [Per-Tab Audio Control](https://chromewebstore.google.com/detail/per-tab-audio-control/fhbglapkjnbiokdjlfbddcchakgpfijg) and [Global Speed](https://github.com/polywock/globalSpeed). The code was written from scratch and includes none of theirs.
 - Font: [Zalando Sans](https://github.com/zalando/sans), [OFL](extension/ui/zalando-OFL.txt).
 - The glass bar of the website: [liquid-glass](https://github.com/tombanaszek1-sketch/liquid-glass-skill), by tombanaszek1-sketch, [MIT](docs/liquid-glass-LICENSE.txt).
-- Music of the film and the website: “Funkorama” by [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), shortened, slowed down and filtered. In the film, for a second, “Voxel Revolution”, by the same author and with the same license.
+- Music of the film and the website: “Funkorama” by [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), shortened, slowed down and filtered. In the film, for a second, “Voxel Revolution”, by the same author and with the same license. Narration made with ElevenLabs.
 
 ## Star History
 
